@@ -19,12 +19,12 @@
 
 <img width="100%" src="./assets/section-coding-lavender.svg" alt="Coding Profiles"/>
 
-<a href="https://leetcode.com/u/Nitesh_Raaja/"><img width="55%" src="./assets/coding-0-lavender.svg" alt="LeetCode"/></a><br/>
-<a href="https://www.codechef.com/users/troiimax_043"><img width="55%" src="./assets/coding-1.svg" alt="CodeChef"/></a><br/>
-<a href="https://atcoder.jp/users/Troiimax"><img width="55%" src="./assets/coding-2.svg" alt="AtCoder"/></a><br/>
-<a href="https://cses.fi/user/445432"><img width="55%" src="./assets/coding-3.svg" alt="CSES"/></a><br/>
+<a href="https://leetcode.com/u/Nitesh_Raaja/"><img width="55%" src="./assets/coding-0-purple-v2.svg" alt="LeetCode"/></a><br/>
+<a href="https://www.codechef.com/users/troiimax_043"><img width="55%" src="./assets/coding-1-purple-v2.svg" alt="CodeChef"/></a><br/>
+<a href="https://atcoder.jp/users/Troiimax"><img width="55%" src="./assets/coding-2-purple-v2.svg" alt="AtCoder"/></a><br/>
+<a href="https://cses.fi/user/445432"><img width="55%" src="./assets/coding-3-purple-v2.svg" alt="CSES"/></a><br/>
 
-<img width="100%" src="./assets/section-snake.svg" alt="Contribution Snake"/>
+<img width="100%" src="./assets/section-snake-purple-v2.svg" alt="Contribution Snake"/>
 
 <img width="100%" src="https://raw.githubusercontent.com/ptnitesh0220-cyber/ptnitesh0220-cyber/output/github-contribution-grid-snake.svg" alt="Animated contribution snake"/>
 
