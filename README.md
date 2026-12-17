@@ -1,25 +1,25 @@
 <div align="center">
 <img width="100%" src="./assets/lavender-banner.png" alt="Nitesh Raaja PT"/>
-<a href="https://www.linkedin.com/in/nitesh0220/"><img width="15%" src="./assets/social-linkedin.svg" alt="LinkedIn"/></a> &nbsp; <a href="mailto:ptnitesh0220@gmail.com"><img width="15%" src="./assets/social-email.svg" alt="Email"/></a> &nbsp; <a href="https://lighthearted-granita-6b36c7.netlify.app/"><img width="15%" src="./assets/social-portfolio.svg" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/nitesh0220/"><img width="15%" src="./assets/social-linkedin-lavender.svg" alt="LinkedIn"/></a> &nbsp; <a href="mailto:ptnitesh0220@gmail.com"><img width="15%" src="./assets/social-email-lavender.svg" alt="Email"/></a> &nbsp; <a href="https://lighthearted-granita-6b36c7.netlify.app/"><img width="15%" src="./assets/social-portfolio-lavender.svg" alt="Portfolio"/></a>
 
-<img width="100%" src="./assets/readable-about.svg" alt="About Me and Tech Stack"/>
-<a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-spaced-v3.svg" alt="Featured Project — PriceLens"/></a>
+<img width="100%" src="./assets/readable-about-lavender.svg" alt="About Me and Tech Stack"/>
+<a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-spaced-v3-lavender.svg" alt="Featured Project — PriceLens"/></a>
 
-<img width="100%" src="./assets/experience-spaced-v2.svg" alt="Hackathons and Certifications"/>
+<img width="100%" src="./assets/experience-spaced-v2-lavender.svg" alt="Hackathons and Certifications"/>
 
-<img width="100%" src="./assets/section-analytics.svg" alt="GitHub Analytics"/>
+<img width="100%" src="./assets/section-analytics-lavender.svg" alt="GitHub Analytics"/>
 
-<img width="58%" src="https://streak-stats.demolab.com/?user=ptnitesh0220-cyber&amp;background=10161c&amp;border=526650&amp;ring=A3B18A&amp;fire=A3B18A&amp;currStreakLabel=A3B18A&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=A3B18A&amp;dates=9CA3AF" alt="GitHub Streak"/>
+<img width="58%" src="https://streak-stats.demolab.com/?user=ptnitesh0220-cyber&amp;background=171522&amp;border=645d91&amp;ring=b9afe5&amp;fire=b9afe5&amp;currStreakLabel=b9afe5&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=b9afe5&amp;dates=9CA3AF" alt="GitHub Streak"/>
 
-<img width="52%" src="https://github-readme-stats.shion.dev/api?username=ptnitesh0220-cyber&amp;show_icons=true&amp;bg_color=10161c&amp;title_color=b5d88e&amp;text_color=e6edf3&amp;icon_color=b5d88e&amp;border_color=526650" alt="GitHub Analytics"/>
+<img width="52%" src="https://github-readme-stats.shion.dev/api?username=ptnitesh0220-cyber&amp;show_icons=true&amp;bg_color=171522&amp;title_color=b9afe5&amp;text_color=e6edf3&amp;icon_color=b9afe5&amp;border_color=645d91" alt="GitHub Analytics"/>
 
 <img width="66%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="profile-details"/><img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="stats"/>
 
 <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="repos-per-language"/><img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="most-commit-language"/><img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ptnitesh0220-cyber&amp;theme=github_dark&amp;utcOffset=5.5" alt="productive-time"/>
 
-<img width="100%" src="./assets/section-coding.svg" alt="Coding Profiles"/>
+<img width="100%" src="./assets/section-coding-lavender.svg" alt="Coding Profiles"/>
 
-<a href="https://leetcode.com/u/Nitesh_Raaja/"><img width="55%" src="./assets/coding-0.svg" alt="LeetCode"/></a><br/>
+<a href="https://leetcode.com/u/Nitesh_Raaja/"><img width="55%" src="./assets/coding-0-lavender.svg" alt="LeetCode"/></a><br/>
 <a href="https://www.codechef.com/users/troiimax_043"><img width="55%" src="./assets/coding-1.svg" alt="CodeChef"/></a><br/>
 <a href="https://atcoder.jp/users/Troiimax"><img width="55%" src="./assets/coding-2.svg" alt="AtCoder"/></a><br/>
 <a href="https://cses.fi/user/445432"><img width="55%" src="./assets/coding-3.svg" alt="CSES"/></a><br/>
