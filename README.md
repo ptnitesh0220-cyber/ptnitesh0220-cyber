@@ -24,8 +24,6 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/ptnitesh0220-cyber/ptnitesh0220-cyber/output/github-contribution-grid-snake.svg" alt="Animated contribution snake"/>
 
-<img width="100%" src="./assets/readable-focus.svg" alt="Current Focus"/>
-
 [![LeetCode](https://img.shields.io/badge/LeetCode-26312E?logo=leetcode&logoColor=A8D77D)](https://leetcode.com/u/Nitesh_Raaja/) [![CodeChef](https://img.shields.io/badge/CodeChef-26312E?logo=codechef&logoColor=A8D77D)](https://www.codechef.com/users/troiimax_043) [![AtCoder](https://img.shields.io/badge/AtCoder-26312E)](https://atcoder.jp/users/Troiimax) [![CSES](https://img.shields.io/badge/CSES-26312E)](https://cses.fi/user/445432)
 
 <img width="100%" src="./assets/final-quote.png" alt="Building secure, intelligent and impactful software solutions for the future."/>
