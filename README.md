@@ -1,29 +1,22 @@
 <div align="center">
-<img width="100%" src="./assets/premium-v2-header.svg" alt="Nitesh Raaja PT — Aspiring Software Engineer, B.E. CSE Cyber Security"/>
+<img width="100%" src="./assets/reference-header.png" alt="Nitesh Raaja PT — Cyber Security"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-526650?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nitesh0220/) [![Email](https://img.shields.io/badge/Email-526650?style=for-the-badge&logo=gmail)](mailto:ptnitesh0220@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-526650?style=for-the-badge)](https://lighthearted-granita-6b36c7.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A8D77D?style=for-the-badge&logo=linkedin&logoColor=10161c)](https://www.linkedin.com/in/nitesh0220/) [![Email](https://img.shields.io/badge/Email-26312E?style=for-the-badge&logo=gmail&logoColor=A8D77D)](mailto:ptnitesh0220@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-26312E?style=for-the-badge)](https://lighthearted-granita-6b36c7.netlify.app/)
+</div>
+<table><tr><td width="50%"><img src="./assets/reference-about.png" alt="About me"/></td><td width="50%"><b>Tech Stack</b><br/><img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,git,github&perline=4&theme=dark" alt="Skills"/><br/>SQL · DSA · OOP</td></tr></table>
 
-<img width="100%" src="./assets/premium-v2-about-skills.svg" alt="About me and skills: Java, Python, C, C++, HTML, CSS, SQL, DSA, OOP, Git, GitHub"/>
-
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,git,github&theme=dark" alt="Programming and tools"/>
-
-<img width="100%" src="./assets/premium-v2-projects.svg" alt="Projects: PriceLens, AI-Powered Job Portal, AssetFlow"/>
-
-[![Live Demo](https://img.shields.io/badge/PriceLens-Live_Demo-526650?style=for-the-badge)](https://pricelens-h53a.onrender.com/) [![Source Code](https://img.shields.io/badge/PriceLens-Source_Code-526650?style=for-the-badge&logo=github)](https://github.com/ptnitesh0220-cyber/PriceLens)
-
-<img width="100%" src="./assets/premium-v2-experience.svg" alt="Hackathons and certifications"/>
+### Featured Projects
+<table><tr><td width="33%"><b>PriceLens</b><br/>Price comparison, image search, wishlist and alerts.<br/><a href="https://github.com/ptnitesh0220-cyber/PriceLens">Repo</a> · <a href="https://pricelens-h53a.onrender.com/">Live Demo</a></td><td width="33%"><b>AI-Powered Job Portal</b><br/>AI-assisted recruitment and resume builder.</td><td width="33%"><b>AssetFlow</b><br/>Asset tracking and resource management.</td></tr></table>
+<table><tr><td width="50%"><img src="./assets/reference-hackathons.png" alt="Hackathons"/></td><td width="50%"><b>Certifications</b><br/>Python – C-DAC (A+)<br/>DMCP – C-DAC (A)<br/>CMOA – C-DAC (A+)<br/>Introduction to Computer Networking</td></tr></table>
+<div align="center">
 
 ### Coding Profiles
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-303d35?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Nitesh_Raaja/) [![CodeChef](https://img.shields.io/badge/CodeChef-303d35?style=for-the-badge&logo=codechef)](https://www.codechef.com/users/troiimax_043) [![AtCoder](https://img.shields.io/badge/AtCoder-303d35?style=for-the-badge)](https://atcoder.jp/users/Troiimax) [![CSES](https://img.shields.io/badge/CSES-303d35?style=for-the-badge)](https://cses.fi/user/445432)
+[LeetCode](https://leetcode.com/u/Nitesh_Raaja/) · [CodeChef](https://www.codechef.com/users/troiimax_043) · [AtCoder](https://atcoder.jp/users/Troiimax) · [CSES](https://cses.fi/user/445432)
 
 ### GitHub Analytics
+<img width="48%" src="https://github-readme-stats.shion.dev/api?username=ptnitesh0220-cyber&show_icons=true&bg_color=10161c&title_color=b5d88e&text_color=e6edf3&icon_color=b5d88e&border_color=526650" alt="GitHub stats"/>
+<img width="48%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ptnitesh0220-cyber&layout=compact&bg_color=10161c&title_color=b5d88e&text_color=e6edf3&border_color=526650" alt="Languages"/>
 
-<img width="48%" src="https://github-readme-stats.shion.dev/api?username=ptnitesh0220-cyber&show_icons=true&bg_color=161b22&title_color=a8bba3&text_color=cdd9e5&icon_color=a8bba3&border_color=526650" alt="GitHub stats"/>
-<img width="48%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ptnitesh0220-cyber&layout=compact&bg_color=161b22&title_color=a8bba3&text_color=cdd9e5&border_color=526650" alt="Repository language statistics"/>
-
-<img width="100%" src="./assets/premium-v2-focus.svg" alt="Current focus"/>
-
-**Building secure, intelligent and impactful software solutions for the future.**
-
+<img width="48%" src="./assets/reference-focus.png" alt="Current focus"/>
+<img width="100%" src="./assets/reference-quote.png" alt="Building secure, intelligent and impactful software solutions for the future."/>
 </div>
