@@ -4,7 +4,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-A8D77D?style=for-the-badge&logo=linkedin&logoColor=10161c)](https://www.linkedin.com/in/nitesh0220/) [![Email](https://img.shields.io/badge/Email-26312E?style=for-the-badge&logo=gmail&logoColor=A8D77D)](mailto:ptnitesh0220@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-26312E?style=for-the-badge)](https://lighthearted-granita-6b36c7.netlify.app/)
 
 <img width="100%" src="./assets/readable-about.svg" alt="About Me and Tech Stack"/>
-<table width="100%"><tr><td width="73%" valign="middle"><img width="100%" src="./assets/pricelens-left-v2.svg" alt="Featured Project — PriceLens"/></td><td width="27%" valign="middle" align="center"><a href="https://github.com/ptnitesh0220-cyber/PriceLens"><img width="100%" src="./assets/pricelens-repo-v2.svg" alt="Repository"/></a><a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-demo-v2.svg" alt="Live Demo"/></a></td></tr></table>
+<table width="100%"><tr><td width="75%" valign="middle"><img width="100%" src="./assets/pricelens-left-v3.svg" alt="Featured Project — PriceLens"/></td><td width="25%" valign="middle" align="center"><a href="https://github.com/ptnitesh0220-cyber/PriceLens"><img width="100%" src="./assets/pricelens-repo-v3.svg" alt="Repository"/></a><a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-demo-v3.svg" alt="Live Demo"/></a></td></tr></table>
 
 <img width="100%" src="./assets/readable-experience.svg" alt="Hackathons and Certifications"/>
 
