@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="./assets/final-header.png" alt="Nitesh Raaja PT"/>
+<img width="100%" height="160" src="./assets/final-header.png" alt="Nitesh Raaja PT"/>
 
 <a href="https://www.linkedin.com/in/nitesh0220/"><img width="15%" src="./assets/social-linkedin.svg" alt="LinkedIn"/></a> &nbsp; <a href="mailto:ptnitesh0220@gmail.com"><img width="15%" src="./assets/social-email.svg" alt="Email"/></a> &nbsp; <a href="https://lighthearted-granita-6b36c7.netlify.app/"><img width="15%" src="./assets/social-portfolio.svg" alt="Portfolio"/></a>
 
