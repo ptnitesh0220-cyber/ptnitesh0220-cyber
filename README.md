@@ -1,7 +1,7 @@
 <div align="center">
 <img width="100%" src="./assets/final-header.png" alt="Nitesh Raaja PT"/>
 
-<a href="https://www.linkedin.com/in/nitesh0220/"><img width="24%" src="./assets/social-linkedin.svg" alt="LinkedIn"/></a> &nbsp; <a href="mailto:ptnitesh0220@gmail.com"><img width="24%" src="./assets/social-email.svg" alt="Email"/></a> &nbsp; <a href="https://lighthearted-granita-6b36c7.netlify.app/"><img width="24%" src="./assets/social-portfolio.svg" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/nitesh0220/"><img width="19%" src="./assets/social-linkedin.svg" alt="LinkedIn"/></a> &nbsp; <a href="mailto:ptnitesh0220@gmail.com"><img width="19%" src="./assets/social-email.svg" alt="Email"/></a> &nbsp; <a href="https://lighthearted-granita-6b36c7.netlify.app/"><img width="19%" src="./assets/social-portfolio.svg" alt="Portfolio"/></a>
 
 <img width="100%" src="./assets/readable-about.svg" alt="About Me and Tech Stack"/>
 <a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-unified.svg" alt="Featured Project — PriceLens"/></a>
