@@ -6,7 +6,7 @@
 <img width="100%" src="./assets/readable-about.svg" alt="About Me and Tech Stack"/>
 <a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-unified.svg" alt="Featured Project — PriceLens"/></a>
 
-<img width="100%" src="./assets/experience-reference-v3.svg" alt="Hackathons and Certifications"/>
+<img width="100%" src="./assets/experience-reference-v4.svg" alt="Hackathons and Certifications"/>
 
 ### GitHub Analytics
 
