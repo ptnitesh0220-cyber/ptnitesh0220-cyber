@@ -12,7 +12,7 @@
 
 ### GitHub Analytics
 
-<img width="58%" src="https://streak-stats.demolab.com/?user=ptnitesh0220-cyber&amp;background=10161c&amp;border=526650&amp;ring=A3B18A&amp;fire=A3B18A&amp;currStreakLabel=A3B18A&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=A3B18A&amp;dates=9CA3AF" alt="GitHub Streak"/><img width="36%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ptnitesh0220-cyber&amp;layout=compact&amp;bg_color=10161c&amp;title_color=b5d88e&amp;text_color=e6edf3&amp;border_color=526650" alt="Most Used Languages"/>
+<img width="58%" src="https://streak-stats.demolab.com/?user=ptnitesh0220-cyber&amp;background=10161c&amp;border=526650&amp;ring=A3B18A&amp;fire=A3B18A&amp;currStreakLabel=A3B18A&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=A3B18A&amp;dates=9CA3AF" alt="GitHub Streak"/>
 
 <img width="52%" src="https://github-readme-stats.shion.dev/api?username=ptnitesh0220-cyber&amp;show_icons=true&amp;bg_color=10161c&amp;title_color=b5d88e&amp;text_color=e6edf3&amp;icon_color=b5d88e&amp;border_color=526650" alt="GitHub Analytics"/>
 
