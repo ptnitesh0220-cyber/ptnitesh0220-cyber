@@ -4,7 +4,7 @@
 <a href="https://www.linkedin.com/in/nitesh0220/"><img width="15%" src="./assets/social-linkedin.svg" alt="LinkedIn"/></a> &nbsp; <a href="mailto:ptnitesh0220@gmail.com"><img width="15%" src="./assets/social-email.svg" alt="Email"/></a> &nbsp; <a href="https://lighthearted-granita-6b36c7.netlify.app/"><img width="15%" src="./assets/social-portfolio.svg" alt="Portfolio"/></a>
 
 <img width="100%" src="./assets/readable-about.svg" alt="About Me and Tech Stack"/>
-<a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-spaced-v2.svg" alt="Featured Project — PriceLens"/></a>
+<a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-spaced-v3.svg" alt="Featured Project — PriceLens"/></a>
 
 <img width="100%" src="./assets/experience-spaced-v2.svg" alt="Hackathons and Certifications"/>
 
