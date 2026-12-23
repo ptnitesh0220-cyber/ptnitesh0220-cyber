@@ -1,6 +1,6 @@
 <div align="center">
 <img width="100%" src="./assets/lavender-banner.png" alt="Nitesh Raaja PT"/>
-<a href="https://www.linkedin.com/in/nitesh0220/"><img width="15%" src="./assets/social-linkedin-lavender.svg" alt="LinkedIn"/></a> &nbsp; <a href="mailto:ptnitesh0220@gmail.com"><img width="15%" src="./assets/social-email-lavender.svg" alt="Email"/></a> &nbsp; <img width="15%" src="./assets/social-portfolio-lavender.svg" alt="Portfolio"/>
+<a href="https://www.linkedin.com/in/nitesh0220/"><img width="15%" src="./assets/social-linkedin-lavender.svg" alt="LinkedIn"/></a> &nbsp; <a href="mailto:ptnitesh0220@gmail.com"><img width="15%" src="./assets/social-email-lavender.svg" alt="Email"/></a> &nbsp; <a href="https://niteshraaja.lovable.app"><img width="15%" src="./assets/social-portfolio-lavender.svg" alt="Portfolio"/></a>
 
 <img width="100%" src="./assets/readable-about-lavender.svg" alt="About Me and Tech Stack"/>
 <a href="https://github.com/ptnitesh0220-cyber/PriceLens"><img width="100%" src="./assets/pricelens-link-repository.svg" alt="Featured Project — PriceLens Repository"/></a><br/><a href="https://pricelens-h53a.onrender.com/"><img width="100%" src="./assets/pricelens-link-demo.svg" alt="PriceLens Live Demo"/></a>
