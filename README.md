@@ -11,8 +11,6 @@
 
 <img width="58%" src="https://streak-stats.demolab.com/?user=ptnitesh0220-cyber&amp;background=171522&amp;border=645d91&amp;ring=b9afe5&amp;fire=b9afe5&amp;currStreakLabel=b9afe5&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=b9afe5&amp;dates=9CA3AF" alt="GitHub Streak"/>
 
-<img width="52%" src="https://github-readme-stats.shion.dev/api?username=ptnitesh0220-cyber&amp;show_icons=true&amp;bg_color=171522&amp;title_color=b9afe5&amp;text_color=e6edf3&amp;icon_color=b9afe5&amp;border_color=645d91" alt="GitHub Analytics"/>
-
 <img width="66%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="profile-details"/><img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="stats"/>
 
 <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="repos-per-language"/><img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="most-commit-language"/><img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ptnitesh0220-cyber&amp;theme=github_dark&amp;utcOffset=5.5" alt="productive-time"/>
