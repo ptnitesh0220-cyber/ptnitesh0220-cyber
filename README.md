@@ -15,6 +15,10 @@
 
 <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="repos-per-language"/><img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ptnitesh0220-cyber&amp;theme=github_dark" alt="most-commit-language"/><img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ptnitesh0220-cyber&amp;theme=github_dark&amp;utcOffset=5.5" alt="productive-time"/>
 
+<img width="100%" src="./assets/section-trophies-lavender.svg" alt="GitHub Trophies"/>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy"><img width="100%" src="https://github-profile-trophy-fork-two.vercel.app/?username=ptnitesh0220-cyber&amp;theme=dracula&amp;column=8&amp;row=1&amp;no-frame=true&amp;no-bg=true&amp;margin-w=6" alt="GitHub Profile Trophies"/></a>
+
 <img width="100%" src="./assets/section-coding-lavender.svg" alt="Coding Profiles"/>
 
 <a href="https://leetcode.com/u/Nitesh_Raaja/"><img width="55%" src="./assets/coding-0-purple-v2.svg" alt="LeetCode"/></a><br/>
